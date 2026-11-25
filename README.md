@@ -789,6 +789,10 @@ The project was tested and viewed on the following browsers with no errors:
 
 ## Deployment
 
+### Live site
+
+The live site is at <https://theforum.danielpearce.co.uk/>. Its pages are checked automatically on every change.
+
 ### Local Deployment
 The following steps are used to locally deploy this project for development:
 
